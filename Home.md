@@ -1,3 +1,4 @@
+# OpenVariant
 <table border="4" cellspacing="0" cellpadding="5">
   <tr>
     <!-- Left column: First link with the image -->
@@ -27,9 +28,11 @@
   </tr>
 </table>
 
-### Documentation: [https://openvariant.readthedocs.io](https://openvariant.readthedocs.io)
+### Documentation 
 
-### Contact: 
+[https://openvariant.readthedocs.io](https://openvariant.readthedocs.io)
+
+### Contact
 
 E-mail: [bbglab@irbbarcelona.org](mailto:bbglab@irbbarcelona.org)
 
